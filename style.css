@@ -1,0 +1,142 @@
+@font-face {
+  font-family: vazir;
+  src: url(font/vazir/eot/Vazir-Bold-FD.eot);
+  src:
+    url(font/vazir/eot/Vazir-Bold-FD.eot?#iefix) format("FontName-opentype"),
+    url(font/vazir/woff/Vazir-Bold-FD.woff) format("woff")
+      url(font/vazir/woff2/Vazir-Bold-FD.woff2) format("woff2"),
+    url(font/vazir/ttf/Vazir-Bold-FD.ttf) format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: vazir;
+  src: url(font/vazir/eot/Vazir-FD.eot);
+  src:
+    url(font/vazir/eot/Vazir-FD.eot?#iefix) format("FontName-opentype"),
+    url(font/vazir/woff/Vazir-FD.woff) format("woff")
+      url(font/vazir/woff2/Vazir-FD.woff2) format("woff2"),
+    url(font/vazir/ttf/Vazir-FD.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: vazir;
+  src: url(font/vazir/eot/Vazir-Light-FD.eot);
+  src:
+    url(font/vazir/eot/Vazir-Light-FD.eot) format("FontName-opentype"),
+    url(font/vazir/woff/Vazir-Light-FD.woff) format("woff")
+      url(font/vazir/woff2/Vazir-Light-FD.woff2) format("woff2"),
+    url(font/vazir/ttf/Vazir-Light-FD.ttf) format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: vazir;
+  src: url(font/vazir/eot/Vazir-Thin-FD.eot);
+  src:
+    url(font/vazir/eot/Vazir-Thin-FD.eot?#iefix) format("FontName-opentype"),
+    url(font/vazir/woff/Vazir-Thin-FD.woff) format("woff")
+      url(font/vazir/woff2/Vazir-Thin-FD.woff2) format("woff2"),
+    url(font/vazir/ttf/Vazir-Thin-FD.ttf) format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+body {
+  font-family: vazir;
+}
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+.parents {
+  display: flex;
+  justify-content: space-between;
+}
+.logomain {
+  display: flex;
+  margin-top: 1px;
+}
+.title {
+  margin-right: 5px;
+  margin-top: 7px;
+  font-weight: 999;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  color: rgba(64, 176, 239, 1);
+  cursor: pointer;
+}
+li {
+  all: unset;
+}
+a {
+  all: unset;
+}
+.nav-ul {
+  display: flex;
+  gap: 30px;
+  margin-top: -8px;
+}
+.bluep {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  margin-top: 19px;
+  position: relative;
+  cursor: pointer;
+}
+.bluep::before {
+  content: url(img/Ellipse\ 2\ \(3\).png);
+  position: absolute;
+  right: -18%;
+  top: 10%;
+}
+.navp {
+  color: rgba(62, 64, 69, 1);
+  font-size: 15px;
+  cursor: pointer;
+}
+.icon {
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.navp:hover {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  color: rgba(0, 119, 186, 1);
+  margin-top: 19px;
+  position: relative;
+  cursor: pointer;
+  font-weight: 900;
+}
+.bluep {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  margin-top: 19px;
+  position: relative;
+  cursor: pointer;
+  color: rgba(62, 64, 69, 1);
+}
+.bluep:hover {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  color: rgba(0, 119, 186, 1);
+  margin-top: 19px;
+  position: relative;
+  cursor: pointer;
+  font-weight: 900;
+}
